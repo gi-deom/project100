@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-11-29T20:28:53Z",
+  "updatedAt": "2026-11-30T08:16:30Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Skye's sliding landscape",
+      "location": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Geometry in nature",
       "location": "Fiddlehead fern (© Reza Saputra/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Shelter among the waves",
-      "location": "The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)"
     }
   ]
 }
