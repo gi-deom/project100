@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-02T02:21:59Z",
+  "updatedAt": "2026-12-03T07:12:53Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Dawn over Valletta",
+      "location": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "A southwestern snowfall",
       "location": "Sunset Point, Bryce Canyon National Park, Utah (© Colin D. Young/Alamy)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Autumnal camouflage",
-      "location": "Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)"
     }
   ]
 }
