@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-03T07:12:53Z",
+  "updatedAt": "2026-12-04T07:54:08Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Rooted in history",
+      "location": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Turkey twins",
       "location": "Two wild tom turkeys (© davidsdodd/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "A southwestern snowfall",
-      "location": "Sunset Point, Bryce Canyon National Park, Utah (© Colin D. Young/Alamy)"
     }
   ]
 }
