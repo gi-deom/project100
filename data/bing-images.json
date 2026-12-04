@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-04T07:54:08Z",
+  "updatedAt": "2026-12-04T20:47:44Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "A lasting spot in the wild",
+      "location": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Ribbons of gray and gold",
       "location": "Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.WildTom_EN-US1069249609_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Turkey twins",
-      "location": "Two wild tom turkeys (© davidsdodd/Getty Images)"
     }
   ]
 }
