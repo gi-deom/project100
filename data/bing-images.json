@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-05T07:42:04Z",
+  "updatedAt": "2026-12-05T20:27:06Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Life along the water's edge",
+      "location": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Bridges through time",
       "location": "Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Ribbons of gray and gold",
-      "location": "Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)"
     }
   ]
 }
