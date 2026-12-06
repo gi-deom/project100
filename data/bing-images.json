@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-06T07:28:13Z",
+  "updatedAt": "2026-12-06T20:28:25Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Storybook panorama",
+      "location": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Skimming the sea",
       "location": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Bridges through time",
-      "location": "Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)"
     }
   ]
 }
