@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-06T20:28:25Z",
+  "updatedAt": "2026-12-07T08:03:23Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "A day of infamy",
+      "location": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Skye's sliding landscape",
       "location": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Skimming the sea",
-      "location": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)"
     }
   ]
 }
