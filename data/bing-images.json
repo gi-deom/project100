@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-08T01:57:32Z",
+  "updatedAt": "2026-12-08T18:19:32Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Dance of the Northern Lights",
+      "location": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Home of the emperors",
       "location": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Skye's sliding landscape",
-      "location": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)"
     }
   ]
 }
