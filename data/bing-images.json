@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-10T22:37:13Z",
+  "updatedAt": "2026-12-11T15:01:14Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Celebrating nature's giants",
+      "location": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "A lasting spot in the wild",
       "location": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Rooted in history",
-      "location": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)"
     }
   ]
 }
