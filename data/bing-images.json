@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-11T15:01:14Z",
+  "updatedAt": "2026-12-12T09:30:38Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Hailing a holiday favorite",
+      "location": "Poinsettia plant (© egiadone/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Life along the water's edge",
       "location": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "A lasting spot in the wild",
-      "location": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)"
     }
   ]
 }
