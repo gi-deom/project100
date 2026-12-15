@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-14T13:59:10Z",
+  "updatedAt": "2026-12-15T13:53:47Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Aglow in the Black Forest",
+      "location": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Dance of the Northern Lights",
       "location": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "A day of infamy",
-      "location": "American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)"
     }
   ]
 }
