@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-15T13:53:47Z",
+  "updatedAt": "2026-12-16T08:30:56Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Snow and alpenglow",
+      "location": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "The golden glow of history",
       "location": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Dance of the Northern Lights",
-      "location": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)"
     }
   ]
 }
