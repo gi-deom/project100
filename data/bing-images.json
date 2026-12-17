@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-17T05:48:55Z",
+  "updatedAt": "2026-12-17T12:59:11Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Taking the scenic route",
+      "location": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Breath of the wild",
       "location": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "The golden glow of history",
-      "location": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)"
     }
   ]
 }
