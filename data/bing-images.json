@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-18T05:18:08Z",
+  "updatedAt": "2026-12-18T12:41:13Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "The glow of inspiration",
+      "location": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Celebrating nature's giants",
       "location": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Breath of the wild",
-      "location": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)"
     }
   ]
 }
