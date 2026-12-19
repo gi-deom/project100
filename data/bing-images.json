@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-19T05:07:48Z",
+  "updatedAt": "2026-12-19T12:00:03Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "A black and white winter",
+      "location": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Hailing a holiday favorite",
       "location": "Poinsettia plant (© egiadone/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Celebrating nature's giants",
-      "location": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)"
     }
   ]
 }
