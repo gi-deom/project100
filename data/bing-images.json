@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-20T04:56:28Z",
+  "updatedAt": "2026-12-20T12:10:27Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Warming up the polar night",
+      "location": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Small but sturdy",
       "location": "Icelandic horses at sunset (© Jude Limage/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Hailing a holiday favorite",
-      "location": "Poinsettia plant (© egiadone/Getty Images)"
     }
   ]
 }
