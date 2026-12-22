@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-22T00:31:19Z",
+  "updatedAt": "2026-12-22T13:57:25Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "A nub of holiday magic",
+      "location": "Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Aglow in the Black Forest",
       "location": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Birdwatchers assemble!",
-      "location": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)"
     }
   ]
 }
