@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-23T05:57:45Z",
+  "updatedAt": "2026-12-23T13:44:46Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Wrapped in lights",
+      "location": "The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Snow and alpenglow",
       "location": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Aglow in the Black Forest",
-      "location": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)"
     }
   ]
 }
