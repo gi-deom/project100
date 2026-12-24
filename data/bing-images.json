@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-24T05:59:48Z",
+  "updatedAt": "2026-12-24T13:49:20Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "'Twas the night before Christmas",
+      "location": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Taking the scenic route",
       "location": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Snow and alpenglow",
-      "location": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)"
     }
   ]
 }
