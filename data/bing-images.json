@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-25T05:56:51Z",
+  "updatedAt": "2026-12-25T13:42:49Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Happy holidays!",
+      "location": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "The glow of inspiration",
       "location": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Taking the scenic route",
-      "location": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)"
     }
   ]
 }
