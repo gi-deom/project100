@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-27T05:41:35Z",
+  "updatedAt": "2026-12-27T13:12:20Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Where icebergs are born",
+      "location": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Warming up the polar night",
       "location": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "A black and white winter",
-      "location": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)"
     }
   ]
 }
