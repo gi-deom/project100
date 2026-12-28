@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-28T06:24:04Z",
+  "updatedAt": "2026-12-28T22:25:15Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Carved in sandstone",
+      "location": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Golden light on the longest night",
       "location": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Warming up the polar night",
-      "location": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)"
     }
   ]
 }
