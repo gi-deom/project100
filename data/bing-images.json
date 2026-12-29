@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-29T07:02:23Z",
+  "updatedAt": "2026-12-29T19:55:39Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "A taste of the Chocolate Hills",
+      "location": "Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "A nub of holiday magic",
       "location": "Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Golden light on the longest night",
-      "location": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)"
     }
   ]
 }
