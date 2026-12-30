@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-30T06:19:13Z",
+  "updatedAt": "2026-12-30T23:29:33Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "A fortress in the sky",
+      "location": "Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Wrapped in lights",
       "location": "The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "A nub of holiday magic",
-      "location": "Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)"
     }
   ]
 }
