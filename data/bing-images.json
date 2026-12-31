@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-31T06:15:50Z",
+  "updatedAt": "2026-12-31T14:37:53Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Goodbye 2026!",
+      "location": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "'Twas the night before Christmas",
       "location": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Wrapped in lights",
-      "location": "The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)"
     }
   ]
 }
