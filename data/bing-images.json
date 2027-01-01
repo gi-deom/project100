@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2027-01-01T06:49:48Z",
+  "updatedAt": "2027-01-01T19:49:40Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "New Year naps",
+      "location": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "Happy holidays!",
       "location": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "'Twas the night before Christmas",
-      "location": "Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)"
     }
   ]
 }
