@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2027-01-02T06:06:23Z",
+  "updatedAt": "2027-01-02T13:39:28Z",
   "images": [
+    {
+      "url": "https://www.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "type": "image",
+      "title": "Stand tall and reflect",
+      "location": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)"
+    },
     {
       "url": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "type": "image",
@@ -42,12 +48,6 @@
       "type": "image",
       "title": "A breath of fresh air",
       "location": "Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)"
-    },
-    {
-      "url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "type": "image",
-      "title": "Happy holidays!",
-      "location": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)"
     }
   ]
 }
